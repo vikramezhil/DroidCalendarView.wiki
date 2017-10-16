@@ -6,6 +6,8 @@ Welcome to the **DroidCalendarView** library.
 
 * [Customizations](https://github.com/vikramezhil/DroidCalendarView/wiki/2.-Customizations)
 
+* [Swipe Gestures](https://github.com/vikramezhil/DroidCalendarView/wiki/3.-Swipe-Gestures)
+
 * [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
 
 * [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidCalendarView/v1.0.2/javadoc/)
