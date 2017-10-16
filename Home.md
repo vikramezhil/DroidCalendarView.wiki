@@ -1,5 +1,9 @@
 Welcome to the **DroidCalendarView** library.
 
-**JavaDoc**
+### Documentation Chapters
 
-It exists! You can have a look at it [here](https://jitpack.io/com/github/vikramezhil/DroidCalendarView/v1.0.1/javadoc/)
+* [Getting Started](https://github.com/vikramezhil/DroidSpeech/wiki/1.-Getting-Started)
+
+* [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
+
+* [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidCalendarView/v1.0.2/javadoc/)
