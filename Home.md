@@ -4,6 +4,8 @@ Welcome to the **DroidCalendarView** library.
 
 * [Getting Started](https://github.com/vikramezhil/DroidCalendarView/wiki/1.-Getting-Started)
 
+* [Customizations](https://github.com/vikramezhil/DroidCalendarView/wiki/2.-Customizations)
+
 * [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
 
 * [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidCalendarView/v1.0.2/javadoc/)
