@@ -2,7 +2,7 @@ Welcome to the **DroidCalendarView** library.
 
 ### Documentation Chapters
 
-* [Getting Started](https://github.com/vikramezhil/DroidSpeech/wiki/1.-Getting-Started)
+* [Getting Started](https://github.com/vikramezhil/DroidCalendarView/wiki/1.-Getting-Started)
 
 * [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
 
