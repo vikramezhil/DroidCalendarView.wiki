@@ -10,4 +10,6 @@ Welcome to the **DroidCalendarView** library.
 
 * [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
 
+* [Proguard](https://github.com/vikramezhil/DroidSpeech/wiki/5.-Proguard)
+
 * [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidCalendarView/v1.0.2/javadoc/)
